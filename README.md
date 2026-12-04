@@ -14,20 +14,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Michael%20Zhang-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/michael-zhang-839671b1/ "LinkedIn")
 [![Facebook](https://img.shields.io/badge/Facebook-Michael%20Zhang-blue?style=flat-square&logo=Facebook)](https://www.facebook.com/zhenwu.zhang "Facebook")
 
----
-
-<p align="center">
-  <a href="https://github.com/M-ichae-l">
-    <img height="180" alt="M-ichae-l's GitHub stats"
-      src="https://github-readme-stats.vercel.app/api?username=M-ichae-l&theme=vue-dark&show_icons=true" />
-  </a>
-  <a href="https://github.com/M-ichae-l">
-    <img height="180" alt="M-ichae-l's top languages"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-ichae-l&theme=vue-dark&layout=compact" />
-  </a>
-</p>
-
----
 
 <br />
 
